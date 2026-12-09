@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contactos - Clube de Programação</title>
+</head>
+<body>
+    <header>
+        <h1>Contactos do Clube</h1>
+        <nav aria-label="Navegação Principal">
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="regras.html">Regras</a></li>
+                <li><a href="horario.html">Horário</a></li>
+                <li><a href="multimedia.html">Multimédia</a></li>
+                <li><a href="paginas/galeria.html">Galeria</a></li>
+                <li><a href="contactos.html">Contactos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="formulario">
+            <h2>Fala connosco</h2>
+            <!-- O form envia os dados para o action, pelo method -->
+             <form action="https://httpbin.org/post" method="post">
+            
+                <p>
+                    <!-- label for e id do input; name = nome do dado enviado -->
+                     <label for="nome">Nome</label>
+                     <input type="text" name="nome" id="nome" required minlength="3">
+                </p>
+                 <p>
+                     <label for="email">Email</label>
+                     <input type="email" name="email" id="email" placeholder="nome@exemplo.pt" required>
+                 </p>
+                 <p>
+                     <label for="telemovel">Telemóvel (opcional)</label>
+                     <input type="tel" name="telemovel" id="telemovel"
+                        pattern="9[0-9]{8}" title="9 algarismos, a começar por 9">
+                 </p>
+                 <p>
+                    <label for="assunto">Assunto</label>
+                    <select name="assunto" id="assunto">
+                        <option value="" selected disabled>Seleciona uma opção</option>
+                        <option value="inscricao">Quero inscrever-me</option>
+                        <option value="duvida">Tenho uma dúvida</option>
+                        <option value="outro">Outro assunto</option>
+                    </select>
+                 </p>
+                 <!-- <p>
+                    <label for="assunto2">Assunto 2</label>
+                    <select name="assunto2" id="assunto2" disabled="disabled">
+                        <option value="inscricao">Quero inscrever-me</option>
+                        <option value="duvida">Tenho uma dúvida</option>
+                        <option value="outro">Outro assunto</option>
+                    </select>
+                 </p> -->
+                 <p>
+                    <!-- Rádio: o mesmo name faz deles um grupo -->
+                     <fieldset>
+                        <legend>Preferes que te contactemos por:</legend>
+                        <label><input type="radio" name="preferencia" value="email" checked>Email</label>
+                        <label><input type="radio" name="preferencia" value="telemovel">Telemóvel</label>
+                     </fieldset>
+                 </p>
+                 <p>
+                    <label for="mensagem">Mensagem</label><br>
+                    <textarea name="mensagem" id="mensagem" rows="5" maxlength="500"></textarea>
+                 </p>
+                 <p>
+                    <label>
+                        <input type="checkbox" name="novidades" value="sim">
+                        Quero receber as novidades do clube
+                    </label>
+                 </p>
+                 <p>
+                    <button type="submit">Enviar</button>
+                    <button type="reset">Limpar</button>
+                 </p>
+             </form>
+        </section>
+    </main>
+
+    <footer>
+        <p><small>&copy; 2026 Clube de Programação - TINT1</small></p>
+    </footer>
+    
+</body>
+</html>

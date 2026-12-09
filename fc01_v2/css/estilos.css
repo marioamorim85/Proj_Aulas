@@ -1,0 +1,138 @@
+/* Clube de Programação · folha de estilos (T03, 2 de dezembro de 2026) */
+
+/* ---------- 1. Box model: o width inclui padding e border ---------- */
+* {
+    box-sizing: border-box;
+}
+
+/* ---------- 2. Elementos e herança ---------- */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f3f6f9;
+    color: #1f2937;
+    line-height: 1.5;
+    margin: 0;
+    padding: 0 24px;
+}
+
+h1 {
+    color: #0b3c5d;
+}
+
+h2 {
+    color: #1671b9;
+}
+
+/* ---------- 3. Descendente e :hover ---------- */
+nav a {
+    color: #1671b9;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* ---------- 4. Classe ---------- */
+.destaque {
+    background-color: #fff4e0;
+    padding: 8px 12px;
+}
+
+/* ---------- 5. Tabelas (vinham do <style> do horario.html) ---------- */
+table,
+th,
+td {
+    border: 1px solid #999999;
+    border-collapse: collapse;
+    padding: 6px 10px;
+}
+
+th {
+    background-color: #eaf4fb;
+}
+
+caption {
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+/* ---------- 6. Box model: o cartão do formulário ---------- */
+.cartao {
+    max-width: 480px;
+    background-color: #ffffff;
+    padding: 24px;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    margin: 20px 0;
+}
+
+/* ---------- 7. Formulário ---------- */
+label {
+    display: block;
+    font-weight: bold;
+    color: #0b3c5d;
+    margin-bottom: 4px;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #94a3b8;
+    border-radius: 4px;
+    margin-bottom: 14px;
+    font-size: 15px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #1671b9;
+    outline: 2px solid #eaf4fb;
+}
+
+fieldset {
+    border: 1px solid #e5e7eb;
+    border-radius: 4px;
+    margin-bottom: 14px;
+}
+
+.opcao {
+    font-weight: normal;
+}
+
+.opcao input {
+    width: auto;
+    margin: 0 6px 0 0;
+}
+
+button {
+    background-color: #1671b9;
+    color: #ffffff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    font-size: 15px;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #0b3c5d;
+}
+
+.secundario {
+    background-color: #e5e7eb;
+    color: #1f2937;
+}
+
+/* ---------- 8. Imagens e mapa ---------- */
+img {
+    max-width: 100%;
+}
+
+iframe {
+    border: 1px solid #999999;
+}

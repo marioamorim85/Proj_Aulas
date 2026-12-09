@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multimedia</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <header id="topo">
+        <h1>Multimédia</h1>
+        <nav aria-label="Navegação Principal">
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="regras.html">Regras</a></li>
+                <li><a href="horario.html">Horário</a></li>
+                <li><a href="multimedia.html">Multimédia</a></li>
+                <li><a href="paginas/galeria.html">Galeria</a></li>
+                <li><a href="contactos.html">Contactos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="logo">
+            <h2>O nosso logo</h2>
+            <figure>
+                <img src="img/logo.png" alt="Logo do clube: o símbolo de código num quadrado azul" width="200">
+                <figcaption>Figura 1: o logo do clube de Programação</figcaption>
+            </figure>
+        </section>
+
+        <section id="video">
+            <h2>Vídeo de apresentação</h2>
+            <video controls width="480" poster="img/poster.jpg">
+                <source src="media/apresentacao.webm" type="video/webm">
+                <source src="media/apresentacao.mp4" type="video/mp4">
+                O teu navegador não suporta vídeo.
+            </video>
+        </section>
+
+        <section id="audio">
+            <h2>Som de abertura</h2>
+            <audio controls>
+                <source src="media/intro.mp3" type="audio/mpeg">
+                O teu navegador não suporta áudio.
+            </audio>
+        </section>
+
+        <section id="onde">
+            <h2>Onde estamos</h2>
+            <figure>
+                <img src="img/sala.jpg" alt="Ilustração da sala 2.1, com 3 mesas e computadores" width="400">
+                <figcaption>Figura 2: a sala 2.1, onde decorrem as sessões</figcaption>
+            </figure>
+
+            <iframe width="425" height="350" 
+                src="https://www.openstreetmap.org/export/embed.html?bbox=-8.594336807727815%2C41.16593838549364%2C-8.592512905597689%2C41.16693989310458&amp;layer=mapnik&amp;marker=41.16643914121251%2C-8.59342485666275"
+                title="Mapa com a localização do ISTEC Porto"></iframe>
+            <p><small><a href="https://www.openstreetmap.org/?mlat=41.166439&amp;mlon=-8.593425#map=19/41.166439/-8.593425">Ver mapa maior</a> · Mapa: &copy; OpenStreetMap contributors</small></p>
+        </section>
+    </main>
+
+     <footer>
+        <p><small>&copy; 2026 Clube de Programação - TINT1</small></p>
+    </footer>
+
+</body>
+</html>
