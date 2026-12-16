@@ -1,3 +1,4 @@
+
 /* Clube de Programação · folha de estilos (T03, 2 de dezembro de 2026) */
 
 /* ---------- 1. Box model: o width inclui padding e border ---------- */
@@ -70,6 +71,7 @@ caption {
 
 /* ---------- 7. Formulário ---------- */
 label {
+    /* display block para que o label fique em uma linha separada */
     display: block;
     font-weight: bold;
     color: #0b3c5d;

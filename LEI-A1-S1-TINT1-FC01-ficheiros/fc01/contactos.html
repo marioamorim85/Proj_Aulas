@@ -4,6 +4,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contactos - Clube de Programação</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
     <header>
@@ -24,7 +26,7 @@
         <section id="formulario">
             <h2>Fala connosco</h2>
             <!-- O form envia os dados para o action, pelo method -->
-             <form action="https://httpbin.org/post" method="post">
+             <form class="cartao" action="https://httpbin.org/post" method="post">
             
                 <p>
                     <!-- label for e id do input; name = nome do dado enviado -->
@@ -57,14 +59,12 @@
                         <option value="outro">Outro assunto</option>
                     </select>
                  </p> -->
-                 <p>
-                    <!-- Rádio: o mesmo name faz deles um grupo -->
-                     <fieldset>
+                 <!-- Rádio: o mesmo name faz deles um grupo -->
+                 <fieldset>
                         <legend>Preferes que te contactemos por:</legend>
-                        <label><input type="radio" name="preferencia" value="email" checked>Email</label>
-                        <label><input type="radio" name="preferencia" value="telemovel">Telemóvel</label>
+                        <label class="opcao"><input type="radio" name="preferencia" value="email" checked>Email</label>
+                        <label class="opcao"><input type="radio" name="preferencia" value="telemovel">Telemóvel</label>
                      </fieldset>
-                 </p>
                  <p>
                     <label for="mensagem">Mensagem</label><br>
                     <textarea name="mensagem" id="mensagem" rows="5" maxlength="500"></textarea>
@@ -76,8 +76,8 @@
                     </label>
                  </p>
                  <p>
-                    <button type="submit">Enviar</button>
-                    <button type="reset">Limpar</button>
+                    <button class="btn btn-secondary" type="submit">Enviar</button>
+                    <button class="secundario" type="reset">Limpar</button>
                  </p>
              </form>
         </section>
@@ -86,6 +86,8 @@
     <footer>
         <p><small>&copy; 2026 Clube de Programação - TINT1</small></p>
     </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
     
 </body>
 </html>

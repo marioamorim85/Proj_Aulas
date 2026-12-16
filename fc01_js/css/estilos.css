@@ -1,0 +1,42 @@
+/* Clube de Programação · o NOSSO CSS, por cima do Bootstrap (T04, 9 de dezembro de 2026)
+   Este ficheiro é ligado DEPOIS do Bootstrap: em caso de empate, ganha o último. */
+
+/* 1. Cor do clube, usada na navbar (classe nossa, não existe no Bootstrap) */
+.bg-clube {
+    background-color: #0b3c5d;
+}
+
+/* 2. Os títulos ficam com a cor do clube */
+h1,
+h2 {
+    color: #0b3c5d;
+}
+
+/* 3. As imagens dos cards ficam todas com a mesma altura */
+.card-img-top {
+    height: 180px;
+    object-fit: cover;
+}
+
+/* 4. Alterar o Bootstrap: o botão principal passa a ter a cor do clube */
+.btn-primary {
+    background-color: #1671b9;
+    border-color: #1671b9;
+}
+
+.btn-primary:hover {
+    background-color: #0b3c5d;
+    border-color: #0b3c5d;
+}
+
+/* 5. Mapa e vídeo não passam da largura do ecrã */
+iframe,
+video {
+    max-width: 100%;
+}
+
+/* 6. Modo escuro (T05): os títulos ficam mais claros */
+[data-bs-theme="dark"] h1,
+[data-bs-theme="dark"] h2 {
+    color: #8cc4f0;
+}

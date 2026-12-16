@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Multimedia</title>
+    <!-- 1.º o Bootstrap, 2.º o nosso CSS (o último a ser lido ganha) -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <header>
+        <!-- navbar: barra de navegação que encolhe em ecrãs pequenos -->
+        <nav class="navbar navbar-expand-md navbar-dark bg-clube" aria-label="Navegação principal">
+            <div class="container">
+                <a class="navbar-brand" href="index.html">
+                    <img src="img/logo.png" alt="" width="32" height="32" class="me-2">Clube de Programação
+                </a>
+                <!-- botão "hambúrguer": só aparece em ecrãs pequenos -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+                    aria-controls="menu" aria-expanded="false" aria-label="Abrir o menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Início</a></li>
+                        <li class="nav-item"><a class="nav-link" href="regras.html">Regras</a></li>
+                        <li class="nav-item"><a class="nav-link" href="horario.html">Horário</a></li>
+                        <li class="nav-item"><a class="nav-link active" aria-current="page" href="multimedia.html">Multimédia</a></li>
+                        <li class="nav-item"><a class="nav-link" href="paginas/galeria.html">Galeria</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contactos.html">Contactos</a></li>
+                    </ul>
+                    <button id="botao-tema" class="btn btn-outline-light btn-sm ms-md-3" type="button">Modo escuro</button>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container my-4">
+        <h1>Multimédia</h1>
+        <section id="logo">
+            <h2>O nosso logo</h2>
+            <figure>
+                <img class="img-fluid rounded" src="img/logo.png" alt="Logo do clube: o símbolo de código num quadrado azul" width="200">
+                <figcaption>Figura 1: o logo do clube de Programação</figcaption>
+            </figure>
+        </section>
+
+        <section id="video">
+            <h2>Vídeo de apresentação</h2>
+            <video controls width="480" poster="img/poster.jpg">
+                <source src="media/apresentacao.webm" type="video/webm">
+                <source src="media/apresentacao.mp4" type="video/mp4">
+                O teu navegador não suporta vídeo.
+            </video>
+        </section>
+
+        <section id="audio">
+            <h2>Som de abertura</h2>
+            <audio controls>
+                <source src="media/intro.mp3" type="audio/mpeg">
+                O teu navegador não suporta áudio.
+            </audio>
+        </section>
+
+        <section id="onde">
+            <h2>Onde estamos</h2>
+            <figure>
+                <img class="img-fluid rounded" src="img/sala.jpg" alt="Ilustração da sala 2.1, com 3 mesas e computadores" width="400">
+                <figcaption>Figura 2: a sala 2.1, onde decorrem as sessões</figcaption>
+            </figure>
+
+            <iframe width="425" height="350" 
+                src="https://www.openstreetmap.org/export/embed.html?bbox=-8.594336807727815%2C41.16593838549364%2C-8.592512905597689%2C41.16693989310458&amp;layer=mapnik&amp;marker=41.16643914121251%2C-8.59342485666275"
+                title="Mapa com a localização do ISTEC Porto"></iframe>
+            <p><small><a href="https://www.openstreetmap.org/?mlat=41.166439&amp;mlon=-8.593425#map=19/41.166439/-8.593425">Ver mapa maior</a> · Mapa: &copy; OpenStreetMap contributors</small></p>
+        </section>
+    </main>
+
+    <footer class="bg-dark text-white text-center py-3 mt-5">
+        <small>&copy; 2026 Clube de Programação - TINT1</small>
+    </footer>
+
+    <!-- JavaScript do Bootstrap: necessário para o menu abrir no telemóvel -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <!-- o nosso JavaScript, depois do Bootstrap -->
+    <script src="js/script.js"></script>
+</body>
+</html>
