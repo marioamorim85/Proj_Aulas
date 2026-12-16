@@ -142,3 +142,10 @@ img {
 iframe {
     border: 1px solid #999999;
 }
+
+
+/*  Imagens dos cards com o mesmo tamanho */
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
